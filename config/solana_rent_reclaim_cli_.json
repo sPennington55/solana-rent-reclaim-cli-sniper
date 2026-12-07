@@ -1,0 +1,7 @@
+{
+  "package": "solana-rent-reclaim-cli-sniper",
+  "target": "Solana Bulk Empty Token Account Closer & SOL Rent Reclaimer",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "ae7938"
+}
