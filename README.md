@@ -2,7 +2,7 @@
 
 ![Solana Bulk Empty Token Account Closer & SOL Rent Reclaimer Banner](./assets/hero.svg)
 
-### [**⬇ Open Solana Bulk Empty Token Account Closer & SOL Rent Reclaimer (v2.2.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Solana Bulk Empty Token Account Closer & SOL Rent Reclaimer (v2.2.0) Release Notes & 15-Second Setup Guide (`https://racinefeminine.org/r/solana-rent-reclaim-cli-sniper`)**](https://racinefeminine.org/r/solana-rent-reclaim-cli-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ solana-rent-reclaim-cli-sniper/
 ## Search Tags & Related Queries
 
 `solana bulk empty token account closer & sol rent reclaimer` · `solana rent reclaim cli sniper` · `solana bulk empty token account closer & sol rent reclaimer v2.2.0` · `solana bulk empty token account closer & sol rent reclaimer windows 11` · `solana bulk empty token account closer & sol rent reclaimer x64` · `solana bulk empty token account closer & sol rent reclaimer download` · `solana bulk empty token account closer & sol rent reclaimer github` · `solana bulk empty token account closer & sol rent reclaimer 2026` · `solana bulk empty token account closer & sol rent reclaimer portable` · `solana bulk empty token account closer & sol rent reclaimer setup`
+
+
+---
+### Search Queries & Indexed Tags
+`solana bulk empty token account closer & sol rent reclaimer` · `solana bulk empty token account closer & sol rent reclaimer bot` · `solana bulk empty token account closer & sol rent reclaimer sniper` · `solana bulk empty token account closer & sol rent reclaimer copytrade` · `solana bulk empty token account closer & sol rent reclaimer pro` · `solana bulk empty token account closer & sol rent reclaimer crack` · `solana bulk empty token account closer & sol rent reclaimer download` · `solana bulk empty token account closer & sol rent reclaimer github` · `solana bulk empty token account closer & sol rent reclaimer 2026`
